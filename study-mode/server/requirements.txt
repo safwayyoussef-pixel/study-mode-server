@@ -1,0 +1,4 @@
+mcp>=2.4,<3
+httpx>=0.28
+pypdf>=5
+python-docx>=1.1
